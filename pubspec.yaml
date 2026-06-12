@@ -1,0 +1,29 @@
+name: application_muslim
+description: "Aplikasi Muslim - Panduan ibadah harian lengkap"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  http: ^1.2.1
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  google_generative_ai: ^0.4.6
+  hijri: ^3.0.0
+  shimmer: ^3.0.0
+  flutter_compass: ^0.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
